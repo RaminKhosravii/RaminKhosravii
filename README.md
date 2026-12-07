@@ -19,7 +19,7 @@ I'm a developer interested in building useful applications, learning new technol
 
 A community for developers, programming enthusiasts, and tech learners to connect, exchange knowledge, discuss ideas, and grow together.
 
-[![Join R-DEV HUB](https://img.shields.io/badge/Telegram-Join%20R--DEV%20HUB-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+AIKohCsYOF5hMDk0)
+[✈️ **Join R-DEV HUB on Telegram**](https://t.me/+AlKohCsYOF5hMDk0)
 
 **Learn · Share · Build · Connect**
 
