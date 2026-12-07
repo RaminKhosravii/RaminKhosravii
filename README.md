@@ -15,6 +15,14 @@ I'm a developer interested in building useful applications, learning new technol
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/RaminKhosravii85)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B98%20937%20381%201123-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/989373811239)
 
+### 💬 Developer Community — R-DEV HUB
+
+A community for developers, programming enthusiasts, and tech learners to connect, exchange knowledge, discuss ideas, and grow together.
+
+[![Join R-DEV HUB](https://img.shields.io/badge/Telegram-Join%20R--DEV%20HUB-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+AIKohCsYOF5hMDk0)
+
+**Learn · Share · Build · Connect**
+
 ## 🛠️ Tech Stack
 
 ### Languages
