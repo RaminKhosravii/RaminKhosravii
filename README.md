@@ -20,7 +20,7 @@ I'm a developer interested in building useful applications, learning new technol
 
 A community for developers, programming enthusiasts, and tech learners to connect, exchange knowledge, discuss ideas, and grow together.
 
-[✈️ **Join R-DEV HUB on Telegram**](https://t.me/+AlKohCsYOF5hMDk0)
+[✈️ **Join R-DEV HUB on Telegram**](https://t.me/devrhub)
 
 **Learn · Share · Build · Connect**
 
