@@ -1,14 +1,15 @@
 # Hey, I'm Ramin 👋
 
-**Developer | Python & C++ | Building practical software and exploring AI**
+**Computer Engineering Student | Developer | Python & C++ | Exploring AI**
 
 ## 💡 About Me
 
-I'm a developer interested in building useful software, learning new technologies, and turning ideas into reliable applications. I enjoy working across desktop development, web technologies, and AI-powered tools, with a focus on writing maintainable code and continuously improving my engineering skills.
+I'm a **Computer Engineering student** passionate about software development and technology. I enjoy turning ideas into practical applications, exploring new tools, and strengthening my engineering foundations. My interests span desktop development, web technologies, databases, and AI-powered software, with an emphasis on clean, maintainable, and secure solutions.
 
+- 🎓 Studying **Computer Engineering**.
 - 💻 Building desktop, web, and AI-powered applications.
 - 🤖 Exploring local AI, document intelligence, and automation.
-- 🐧 Learning and using Linux, including Ubuntu and Kali Linux.
+- 🐧 Learning and exploring Linux distributions: **Ubuntu, Kali Linux, Fedora, and Arch Linux**.
 - 🤝 Open to collaboration, knowledge sharing, and interesting development projects.
 
 ---
@@ -43,11 +44,13 @@ I'm a developer interested in building useful software, learning new technologie
   <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
 </p>
 
-### Operating Systems
+### Linux Distributions
 
 <p>
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora" />
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux" />
 </p>
 
 ---
