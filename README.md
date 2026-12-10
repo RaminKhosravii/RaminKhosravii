@@ -2,15 +2,75 @@
 
 **Developer | Python & C++ | Building practical software and exploring AI**
 
-I'm a developer interested in building useful applications, learning new technologies, and turning ideas into working software. I enjoy exploring software development across desktop, web, and AI-powered tools.
+## 💡 About Me
 
-- 🔭 Currently building **[DocuMind AI](https://github.com/RaminKhosravii/DocuMind-AI)** — a local-first AI assistant for searching and understanding documents.
-- 🌱 Continuously learning and improving my skills in software development and artificial intelligence.
-- 💻 Interested in desktop applications, web technologies, databases, and local AI.
-- 🐧 Linux user exploring **Ubuntu** and **Kali Linux**.
-- 🤝 Open to learning, collaboration, and interesting development projects.
+I'm a developer interested in building useful software, learning new technologies, and turning ideas into reliable applications. I enjoy working across desktop development, web technologies, and AI-powered tools, with a focus on writing maintainable code and continuously improving my engineering skills.
 
-## 🌐 Connect with me
+- 💻 Building desktop, web, and AI-powered applications.
+- 🤖 Exploring local AI, document intelligence, and automation.
+- 🐧 Learning and using Linux, including Ubuntu and Kali Linux.
+- 🤝 Open to collaboration, knowledge sharing, and interesting development projects.
+
+---
+
+## 🧰 Languages & Technologies
+
+### Programming Languages
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+</p>
+
+### Web Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
+
+### Frameworks, Tools & Databases
+
+<p>
+  <img src="https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
+</p>
+
+### Operating Systems
+
+<p>
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+</p>
+
+---
+
+## 🎯 Current Focus
+
+- Building and improving real-world software projects.
+- Developing **DocuMind AI**, a local-first document assistant powered by AI.
+- Improving software architecture, application security, testing, and maintainability.
+- Expanding my knowledge of desktop development, web technologies, databases, and Linux.
+
+---
+
+## 🚀 Future Goals
+
+- Become a stronger software engineer with solid foundations in computer science.
+- Build reliable, useful, and well-architected applications.
+- Deepen my knowledge of AI and local machine-learning workflows.
+- Contribute to open-source projects and grow alongside the developer community.
+
+---
+
+## 🌐 Connect with Me
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iramin_.1/)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/RaminKhosravii85)
@@ -24,35 +84,15 @@ A community for developers, programming enthusiasts, and tech learners to connec
 
 **Learn · Share · Build · Connect**
 
-## 🛠️ Tech Stack
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-### Web & UI
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-
-### Operating Systems
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-
-### Tools & Databases
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+---
 
 ## 🚀 Featured Project
 
 ### [DocuMind AI](https://github.com/RaminKhosravii/DocuMind-AI)
 
 A local-first document assistant built with Python, Streamlit, SQLite, and Ollama. It extracts text from common document formats and uses retrieval-augmented generation (RAG) to answer questions using locally stored documents.
+
+---
 
 ## 📊 GitHub Stats
 
