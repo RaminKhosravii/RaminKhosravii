@@ -100,9 +100,10 @@ A community for developers, programming enthusiasts, and tech learners to connec
 
 ## 🚀 Featured Project
 
-### [DocuMind AI](https://github.com/RaminKhosravii/DocuMind-AI)
+### [PersianCut AI](https://github.com/RaminKhosravii/PersianCut-AI)
 
-A local-first document assistant built with Python, Streamlit, SQLite, and Ollama. It extracts text from common document formats and uses retrieval-augmented generation (RAG) to answer questions using locally stored documents.
+A free, local-first video editing application focused on Persian-speaking creators. Built with Python and PySide6, PersianCut AI aims to provide a capable desktop editing workflow with FFmpeg-powered media processing, timeline-based editing, and support for common video formats.
+
 
 ---
 
