@@ -106,5 +106,7 @@ A community for developers, programming enthusiasts, and tech learners to connec
 ---
 
 <p align="center">
-  <sub>Always learning. Always building.</sub>
+  <strong><em>「 Always learning. Always building. 」</em></strong>
+  <br />
+  <sub>不断学习 · 持续创造</sub>
 </p>
