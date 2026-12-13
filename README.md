@@ -5,7 +5,7 @@
   <strong>Computer Engineering Student · Software Developer · Open-Source Builder</strong>
 </p>
 <p align="center">
-  Building practical software with Python, C++, web technologies, and local-first AI.
+  Building practical software with Python, C++, web technologies, and local AI.
 </p>
 
 <p align="center">
