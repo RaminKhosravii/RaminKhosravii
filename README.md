@@ -58,26 +58,29 @@
 
 ---
 
-## About
+## 💡 About Me
 
-I'm a Computer Engineering student interested in software engineering, desktop applications, web development, databases, and local AI.
+I'm a **Computer Engineering student** passionate about software development and technology. I enjoy turning ideas into practical applications, exploring new tools, and strengthening my engineering foundations. My interests span desktop development, web technologies, databases, and AI-powered software, with an emphasis on clean, maintainable, and secure solutions.
 
-I focus on building maintainable applications, understanding systems from the inside out, and improving through practical engineering work.
+- 🎓 Studying **Computer Engineering**.
+- 💻 Building desktop, web, and AI-powered applications.
+- 🤖 Exploring local AI, document intelligence, and automation.
+- 🐧 Learning and exploring Linux distributions: **Ubuntu, Kali Linux, Fedora, and Arch Linux**.
+- 📝 Exploring **Vim** and keyboard-driven text editing.
+- 🤝 Open to collaboration, knowledge sharing, and interesting development projects.
 
-- Developing desktop and web applications.
-- Exploring local AI, document intelligence, and media-processing workflows.
-- Practicing software architecture, testing, application security, and Git-based collaboration.
-- Learning Linux and command-line workflows, including Vim.
+---
 
-## Current Focus
+## 🎯 Current Focus
 
-### PersianCut AI
+- Building and improving real-world software projects.
+- Developing **DocuMind AI**, a local-first document assistant powered by AI.
+- Improving software architecture, application security, testing, and maintainability.
+- Expanding my knowledge of desktop development, web technologies, databases, and Linux.
 
-A free, local-first video-editing application built with Python, PySide6, and FFmpeg. The project focuses on a practical desktop editing workflow, project persistence, timeline-based editing, and reliable media rendering.
+---
 
-[Explore PersianCut AI](https://github.com/RaminKhosravii/PersianCut-AI)
-
-### Other Interests
+## Other Interests
 
 - Local-first AI and document-processing tools.
 - Python automation and desktop development.
@@ -86,19 +89,21 @@ A free, local-first video-editing application built with Python, PySide6, and FF
 
 ---
 
-## Connect
+## 🌐 Connect with Me
 
-<p align="center">
-  <a href="https://t.me/devrhub">
-    <img src="https://img.shields.io/badge/R--DEV%20HUB-Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="R-DEV HUB Telegram community" />
-  </a>
-  <a href="https://t.me/RaminKhosravii85">
-    <img src="https://img.shields.io/badge/Telegram-Contact-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-  <a href="https://www.instagram.com/iramin_.1/">
-    <img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iramin_.1/)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/RaminKhosravii85)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/989373811239)
+
+### 💬 Developer Community — R-DEV HUB
+
+A community for developers, programming enthusiasts, and tech learners to connect, exchange knowledge, discuss ideas, and grow together.
+
+[✈️ **Join R-DEV HUB on Telegram**](https://t.me/devrhub)
+
+**Learn · Share · Build · Connect**
+
+---
 
 <p align="center">
   <sub>Always learning. Always building.</sub>
