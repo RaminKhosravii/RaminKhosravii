@@ -49,7 +49,6 @@
   <img src="https://skillicons.dev/icons?i=python,cpp,cs,js,php,html,css,nodejs,react,qt&perline=10&theme=dark" alt="Programming languages and development tools" />
   <br />
   <img src="https://skillicons.dev/icons?i=docker,git,github,vim,cmake,mysql,linux,bash,powershell&perline=10&theme=dark" alt="Development tools and platforms" />
-  <img src="./assets/sql-server-icon.svg" width="48" height="48" alt="SQL Server" title="SQL Server" />
 </p>
 
 ---
