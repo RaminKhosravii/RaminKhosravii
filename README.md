@@ -46,12 +46,7 @@
 ## Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,cs,js,php,html,css,nodejs,react,qt,docker,git,github,vim,cmake,mysql,linux,bash,powershell&perline=10&theme=dark" alt="Programming languages and development tools" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,cs,js,php,html,css,nodejs,react,qt,docker,git,github,vim,cmake,mysql,mssql,linux,bash,powershell&perline=10&theme=dark" alt="Programming languages and development tools" />
 </p>
 
 ---
