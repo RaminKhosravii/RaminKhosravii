@@ -1,0 +1,40 @@
+{
+  "githubUsername": "RaminKhosravii",
+  "shortName": "RAMIN",
+  "name": "Ramin Khosravi",
+  "role": "Computer Engineering student building practical software and local AI tools",
+  "location": "Shiraz, Iran",
+  "photo": "./assets/avatar.jpg",
+  "accent": "#E1141A",
+  "about": [
+    { "message": "building PersianCut AI — a local-first video editor for creators", "date": "now" },
+    { "message": "learning Linux systems, application security and software architecture", "date": "this week" },
+    { "message": "shipped DocuMind AI — local document search and Ollama-powered Q&A", "date": "last month" },
+    { "message": "started building software and learning engineering fundamentals", "date": "2024" }
+  ],
+  "stack": ["Python", "C++", "JavaScript", "Node.js", "React", "Qt", "Docker", "Git", "GitHub", "Linux", "Bash", "PowerShell", "CMake", "MySQL", "HTML5", "CSS3"],
+  "projects": [
+    { "name": "PersianCut-AI", "url": "https://github.com/RaminKhosravii/PersianCut-AI", "description": "A local-first video editing application focused on Persian gaming creators.", "language": "Python", "tags": ["PySide6", "FFmpeg", "Desktop"] },
+    { "name": "DocuMind-AI", "url": "https://github.com/RaminKhosravii/DocuMind-AI", "description": "Local-first document assistant with semantic search and Ollama-powered Q&A.", "language": "Python", "tags": ["RAG", "Ollama", "AI"] },
+    { "name": "shabrang-digital-card", "url": "https://github.com/RaminKhosravii/shabrang-digital-card", "description": "A responsive digital business card and personal contact experience.", "language": "JavaScript", "tags": ["Web", "Responsive", "Profile"] },
+    { "name": "rk-smart-terrarium", "url": "https://github.com/RaminKhosravii/rk-smart-terrarium", "description": "An embedded smart terrarium project combining software and connected hardware.", "language": "C++", "tags": ["Embedded", "IoT", "C++"] }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/iramin_.1/", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/RaminKhosravii", "icon": "github" },
+    { "label": "Telegram", "url": "https://t.me/RaminKhosravii85", "icon": "telegram" },
+    { "label": "Email", "url": "mailto:raminkhosravii85@gmail.com", "icon": "mail" }
+  ],
+  "sampleData": {
+    "commits": 128, "pullRequests": 13, "issues": 9, "stars": 8, "repos": 12,
+    "followers": 24, "contributions": 286, "currentStreak": 4, "longestStreak": 18,
+    "longestStreakStart": "2026-09-02", "longestStreakEnd": "2026-09-19",
+    "languages": [
+      { "name": "Python", "percent": 58 },
+      { "name": "JavaScript", "percent": 22 },
+      { "name": "C++", "percent": 10 },
+      { "name": "HTML", "percent": 6 },
+      { "name": "CSS", "percent": 4 }
+    ]
+  }
+}
