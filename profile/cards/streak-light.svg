@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img"><title>Animated GitHub profile card</title><style>
+    :root{--bg:undefined;--panel:undefined;--border:undefined;--text:undefined;--muted:undefined;--accent:undefined}
+    .panel{fill:var(--bg);stroke:var(--border);stroke-width:2}
+    .pulse{animation:pulse 9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    .fade{animation:fade 9s ease-in-out infinite}
+    @keyframes pulse{0%,8%{opacity:.2;transform:scale(.88)}25%,78%{opacity:1;transform:scale(1)}100%{opacity:.2;transform:scale(.88)}}
+    @keyframes fade{0%,12%{opacity:0}28%,78%{opacity:1}100%{opacity:0}}
+    @media(prefers-reduced-motion:reduce){.pulse,.fade{animation:none!important;opacity:1!important;transform:none!important}}
+  </style><rect x="1" y="1" width="1278" height="378" rx="18" class="panel"/>undefined</svg>
