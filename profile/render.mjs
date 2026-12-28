@@ -54,8 +54,8 @@ function cardAbout(t){
 }
 function cardStack(t){
   let c=text(28,42,'TECH STACK',18,t.text,700);
-  cfg.stack.forEach((v,i)=>{const x=28+(i%8)*154,y=70+Math.floor(i/8)*126;c+=rect(x,y,138,102,t.panel,12,`stroke="var(--border)"`)+rect(x+54,y+18,30,30,t.accent,6,'class="pulse"')+text(x+69,y+82,v,12,t.text,600,'text-anchor="middle"');});
-  return shell(1280,340,c);
+  cfg.stack.forEach((v,i)=>{const x=28+(i%8)*154,y=70+Math.floor(i/8)*126;const mark=v==='SQL Server'?rect(x+54,y+18,30,30,t.accent,15,'class="pulse"'):rect(x+54,y+18,30,30,t.accent,6,'class="pulse"');c+=rect(x,y,138,102,t.panel,12,`stroke="var(--border)"`)+mark+text(x+69,y+82,v,12,t.text,600,'text-anchor="middle"');});
+  return shell(1280,460,c);
 }
 function cardStats(t){
   const vals=[['COMMITS',data.commits],['PULL REQUESTS',data.pullRequests],['ISSUES',data.issues],['STARS',data.stars],['REPOSITORIES',data.repos]];
