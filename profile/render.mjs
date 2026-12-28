@@ -21,7 +21,9 @@ const themes = {
 const esc = s => String(s ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const text = (x,y,s,size=16,color='var(--text)',weight=500,extra='') => `<text x="${x}" y="${y}" font-family="JetBrains Mono,monospace" font-size="${size}" font-weight="${weight}" fill="${color}" ${extra}>${esc(s)}</text>`;
 const rect = (x,y,w,h,fill='var(--panel)',r=8,extra='') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" ${extra}/>`;
-let activeTheme;\nfunction shell(w,h,content) {\n  const t = activeTheme;
+let activeTheme;
+function shell(w,h,content) {
+  const t = activeTheme;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img"><title>Animated GitHub profile card</title><style>
     :root{--bg:${t.bg};--panel:${t.panel};--border:${t.border};--text:${t.text};--muted:${t.muted};--accent:${t.accent}}
     .panel{fill:var(--bg);stroke:var(--border);stroke-width:2}
@@ -87,7 +89,8 @@ function cardFooter(t){return shell(1280,120,text(30,46,'$ git push origin profi
 
 const cards=[];
 async function emit(id,w,h,fn,alt){for(const mode of ['light','dark']){
-  activeTheme=themes[mode];\n  const svg=fn(activeTheme),name=id+'-'+mode+'.svg';
+  activeTheme=themes[mode];
+  const svg=fn(activeTheme),name=id+'-'+mode+'.svg';
   await writeFile(join(out,name),svg);
   try{await sharp(Buffer.from(svg)).png().toBuffer();}catch(e){throw new Error(name+': '+e.message);}
   cards.push({id,mode,name,alt});
