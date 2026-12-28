@@ -1,4 +1,5 @@
 name: Build profile cards
+# Push runs publish freshly rendered live stats and SVG assets to this branch.
 
 on:
   pull_request:
