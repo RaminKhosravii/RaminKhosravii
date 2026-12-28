@@ -1,105 +1,57 @@
-<!-- Profile dashboard: compact, dark, and automatically updated -->
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm RaminKhosravi</h1>
 
-<h1 align="center">Ramin Khosravi</h1>
-<p align="center">
-  <strong>Computer Engineering Student · Software Developer · Open-Source Builder</strong>
-</p>
-<p align="center">
-  Building practical software with Python, C++, web technologies, and local AI.
-</p>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
+
+## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="https://github.com/RaminKhosravii">GitHub</a>
-  · <a href="https://t.me/devrhub">R-DEV HUB</a>
-  · <a href="https://t.me/RaminKhosravii85">Telegram</a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=raminkhosravii"><img src="https://www.gitskins.com/api/section/stats?username=raminkhosravii&theme=github-dark&mode=dark" alt="raminkhosravii's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=raminkhosravii&theme=nightowl&hide_border=true&cache_seconds=86400" alt="raminkhosravii's GitHub Streak" width="49%" />
 </p>
 
----
-
-## GitHub Overview
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaminKhosravii&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F81F7&text_color=9DA7B3"
-        alt="Most used programming languages"
-        width="100%"
-      />
-    </td>
-    <td width="50%" valign="top">
-      <img
-        src="https://github-readme-stats.vercel.app/api?username=RaminKhosravii&show_icons=true&rank_icon=github&include_all_commits=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F81F7&text_color=9DA7B3&icon_color=2F81F7"
-        alt="GitHub statistics"
-        width="100%"
-      />
-    </td>
-  </tr>
-</table>
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=RaminKhosravii&theme=github-dark-blue&hide_border=true&background=0D1117&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7" alt="GitHub contribution streak" width="70%" />
+  <img src="https://www.gitskins.com/api/section/stack?username=raminkhosravii&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=raminkhosravii&theme=github-dark&mode=dark" alt="RaminKhosravi's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=raminkhosravii&theme=github-dark&mode=dark" alt="raminkhosravii's Activity Graph" />
 </p>
 
----
+## 🛠️ Languages & Tools
 
-## Technologies
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,cs,js,php,html,css,nodejs,react,qt,docker,git,github,vim,cmake,mysql,linux,bash,powershell&perline=7&theme=dark" alt="Programming languages and development tools" />
-</p>
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
----
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-## 💡 About Me
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-I'm a **Computer Engineering student** passionate about software development and technology. I enjoy turning ideas into practical applications, exploring new tools, and strengthening my engineering foundations. My interests span desktop development, web technologies, databases, and AI-powered software, with an emphasis on clean, maintainable, and secure solutions.
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-- 🎓 Studying **Computer Engineering**.
-- 💻 Building desktop, web, and AI-powered applications.
-- 🤖 Exploring local AI, document intelligence, and automation.
-- 🐧 Learning and exploring Linux distributions: **Ubuntu, Kali Linux, Fedora, and Arch Linux**.
-- 📝 Exploring **Vim** and keyboard-driven text editing.
-- 🤝 Open to collaboration, knowledge sharing, and interesting development projects.
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
----
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-## 🎯 Current Focus
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=raminkhosravii&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=raminkhosravii&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=raminkhosravii&theme=github-dark&mode=dark" />
+</picture>
 
-- Building and improving real-world software projects.
-- Developing **DocuMind AI**, a local-first document assistant powered by AI.
-- Improving software architecture, application security, testing, and maintainability.
-- Expanding my knowledge of desktop development, web technologies, databases, and Linux.
+<div align="center">
+  <!---->
+</div>
 
----
-
-## Other Interests
-
-- Local-first AI and document-processing tools.
-- Python automation and desktop development.
-- Linux systems and developer tooling.
-- Open-source collaboration.
-
----
-
-## 🌐 Connect with Me
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iramin_.1/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/RaminKhosravii85)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/989373811239)
-
-### 💬 Developer Community — R-DEV HUB
-
-A community for developers, programming enthusiasts, and tech learners to connect, exchange knowledge, discuss ideas, and grow together.
-
-[✈️ **Join R-DEV HUB on Telegram**](https://t.me/devrhub)
-
-**Learn · Share · Build · Connect**
-
----
-
-<p align="center">
-  <strong><em>「 Always learning. Always building. 」</em></strong>
-  <br />
-  <sub>不断学习 · 持续创造</sub>
-</p>
+<p align="center"><sub>RaminKhosravi · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=raminkhosravii">GitSkins</a></sub></p>
