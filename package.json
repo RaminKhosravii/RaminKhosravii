@@ -1,0 +1,18 @@
+{
+  "name": "ramin-github-profile-cards",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "npm run fetch && npm run render",
+    "check": "node --check profile/fetch.mjs && node --check profile/render.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.34.5",
+    "simple-icons": "15.15.0",
+    "subset-font": "2.3.0"
+  }
+}
