@@ -52,12 +52,12 @@ I'm a **Computer Engineering student at Zand University** with a strong interest
 
 <p align="center">
   <a href="https://github.com/RaminKhosravii">
-    <img src="https://github-readme-stats.vercel.app/api?username=RaminKhosravii&show_icons=true&hide_border=true&theme=github_dark" alt="Ramin's GitHub statistics" width="49%" />
+    <img src="./github-stats.svg" alt="Ramin's GitHub statistics" width="49%" />
   </a>
   <img src="https://streak-stats.demolab.com/?user=RaminKhosravii&theme=github-dark-blue&hide_border=true" alt="Ramin's GitHub streak" width="49%" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaminKhosravii&layout=compact&hide_border=true&theme=github_dark" alt="Most used programming languages" />
+  <img src="./top-langs.svg" alt="Most used programming languages" />
 </p>
 
 ## Other Interests
