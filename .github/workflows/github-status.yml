@@ -91,19 +91,22 @@ jobs:
             ];
             const statBlocks = stats.map(([label, value], index) => {
               const x = 38 + index * 236;
-              return `<rect x="${x}" y="94" width="210" height="105" rx="13" fill="#21152f" stroke="#56327c"/>
-                <text x="${x + 16}" y="127" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12" letter-spacing=".7">${safe(label)}</text>
-                <text x="${x + 16}" y="174" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="700">${Number(value).toLocaleString("en-US")}</text>`;
+              return `<rect x="${x}" y="94" width="210" height="105" rx="13" fill="#171320" stroke="#342642"/>
+                <text x="${x + 16}" y="127" fill="#a99ab8" font-family="Arial,sans-serif" font-size="12" letter-spacing=".7">${safe(label)}</text>
+                <text x="${x + 16}" y="174" fill="#f7f4fb" font-family="Arial,sans-serif" font-size="34" font-weight="700">${Number(value).toLocaleString("en-US")}</text>`;
             }).join("");
             const card = (title, body) => `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
-              <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#100d1c"/><stop offset="1" stop-color="#24123b"/></linearGradient></defs>
-              <rect x="2" y="2" width="996" height="246" rx="20" fill="url(#bg)" stroke="#56327c" stroke-width="2"/>
-              <circle cx="42" cy="43" r="7" fill="#a855f7"/>
-              <text x="64" y="50" fill="#f4eaff" font-family="Arial,sans-serif" font-size="21" font-weight="700">${safe(title)}</text>
+              <defs>
+                <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111018"/><stop offset="1" stop-color="#191326"/></linearGradient>
+                <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+              </defs>
+              <rect x="2" y="2" width="996" height="246" rx="18" fill="url(#panel)" stroke="#332448" stroke-width="2"/>
+              <rect x="30" y="30" width="4" height="25" rx="2" fill="url(#accent)"/>
+              <text x="50" y="50" fill="#f3f0f8" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing=".5">${safe(title)}</text>
               ${body}
-              <text x="40" y="229" fill="#a78bfa" font-family="Arial,sans-serif" font-size="12">UPDATED ${safe(date)} · SOURCE: GITHUB GRAPHQL API</text>
+              <text x="32" y="232" fill="#8f7ca4" font-family="Arial,sans-serif" font-size="11">GITHUB PROFILE · AUTO-UPDATED</text>
             </svg>`;
-            fs.writeFileSync("github-stats.svg", card("GITHUB STATISTICS", statBlocks) + "\n");
+                        fs.writeFileSync("github-stats.svg", card("GITHUB STATISTICS", statBlocks) + "\n");
 
             const languageTotals = new Map();
             for (const repo of repos) {
@@ -126,7 +129,7 @@ jobs:
               const percent = (100 * item.size / Math.max(1, languages.reduce((sum, value) => sum + value.size, 0))).toFixed(1);
               return `<text x="42" y="${y + 12}" fill="#e9ddf7" font-family="Arial,sans-serif" font-size="14">${safe(item.name)}</text>
                 <rect x="230" y="${y}" width="560" height="14" rx="7" fill="#332440"/>
-                <rect x="230" y="${y}" width="${width}" height="14" rx="7" fill="${color}"/>
+                <rect x="230" y="${y}" width="${width}" height="14" rx="7" fill="url(#accent)"/>
                 <text x="820" y="${y + 12}" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="13">${percent}%</text>`;
             }).join("");
             const languageBody = languages.length
