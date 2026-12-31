@@ -1,16 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#100d1c"/><stop offset="1" stop-color="#24123b"/></linearGradient></defs>
-  <rect x="2" y="2" width="996" height="246" rx="20" fill="url(#bg)" stroke="#56327c" stroke-width="2"/>
-  <circle cx="42" cy="43" r="7" fill="#a855f7"/>
-  <text x="64" y="50" fill="#f4eaff" font-family="Arial,sans-serif" font-size="21" font-weight="700">GITHUB STATISTICS</text>
-  <rect x="38" y="94" width="210" height="105" rx="13" fill="#21152f" stroke="#56327c"/>
-    <text x="54" y="127" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12" letter-spacing=".7">PUBLIC REPOSITORIES</text>
-    <text x="54" y="174" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="700">7</text><rect x="274" y="94" width="210" height="105" rx="13" fill="#21152f" stroke="#56327c"/>
-    <text x="290" y="127" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12" letter-spacing=".7">TOTAL STARS</text>
-    <text x="290" y="174" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="700">2</text><rect x="510" y="94" width="210" height="105" rx="13" fill="#21152f" stroke="#56327c"/>
-    <text x="526" y="127" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12" letter-spacing=".7">FOLLOWERS</text>
-    <text x="526" y="174" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="700">1</text><rect x="746" y="94" width="210" height="105" rx="13" fill="#21152f" stroke="#56327c"/>
-    <text x="762" y="127" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12" letter-spacing=".7">FOLLOWING</text>
-    <text x="762" y="174" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="700">1</text>
-  <text x="40" y="229" fill="#a78bfa" font-family="Arial,sans-serif" font-size="12">UPDATED 2026-12-31 · SOURCE: GITHUB GRAPHQL API</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub Statistics</title>
+  <desc id="desc">Public repositories, stars, followers and following.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111018"/><stop offset="1" stop-color="#191326"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+  </defs>
+  <rect x="2" y="2" width="996" height="246" rx="18" fill="url(#panel)" stroke="#332448" stroke-width="2"/>
+  <rect x="30" y="30" width="4" height="25" rx="2" fill="url(#accent)"/>
+  <text x="50" y="50" fill="#f3f0f8" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing=".5">GITHUB STATISTICS</text>
+  <text x="968" y="49" fill="#9b8bab" font-family="Arial,sans-serif" font-size="12" text-anchor="end">RAMINKHOSRAVII</text>
+  <rect x="30" y="82" width="220" height="112" rx="12" fill="#171320" stroke="#342642"/><rect x="30" y="82" width="220" height="3" rx="1.5" fill="url(#accent)"/><text x="47" y="119" fill="#a99ab8" font-family="Arial,sans-serif" font-size="11" letter-spacing=".7">PUBLIC REPOSITORIES</text><text x="47" y="169" fill="#f7f4fb" font-family="Arial,sans-serif" font-size="36" font-weight="700">7</text><rect x="268" y="82" width="220" height="112" rx="12" fill="#171320" stroke="#342642"/><rect x="268" y="82" width="220" height="3" rx="1.5" fill="url(#accent)"/><text x="285" y="119" fill="#a99ab8" font-family="Arial,sans-serif" font-size="11" letter-spacing=".7">TOTAL STARS</text><text x="285" y="169" fill="#f7f4fb" font-family="Arial,sans-serif" font-size="36" font-weight="700">2</text><rect x="506" y="82" width="220" height="112" rx="12" fill="#171320" stroke="#342642"/><rect x="506" y="82" width="220" height="3" rx="1.5" fill="url(#accent)"/><text x="523" y="119" fill="#a99ab8" font-family="Arial,sans-serif" font-size="11" letter-spacing=".7">FOLLOWERS</text><text x="523" y="169" fill="#f7f4fb" font-family="Arial,sans-serif" font-size="36" font-weight="700">1</text><rect x="744" y="82" width="220" height="112" rx="12" fill="#171320" stroke="#342642"/><rect x="744" y="82" width="220" height="3" rx="1.5" fill="url(#accent)"/><text x="761" y="119" fill="#a99ab8" font-family="Arial,sans-serif" font-size="11" letter-spacing=".7">FOLLOWING</text><text x="761" y="169" fill="#f7f4fb" font-family="Arial,sans-serif" font-size="36" font-weight="700">1</text>
+  <text x="32" y="225" fill="#8f7ca4" font-family="Arial,sans-serif" font-size="11">DARK MODE · PROFILE OVERVIEW</text>
+  <circle cx="968" cy="220" r="4" fill="#a78bfa"/>
 </svg>
