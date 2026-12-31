@@ -103,7 +103,7 @@ jobs:
               ${body}
               <text x="40" y="229" fill="#a78bfa" font-family="Arial,sans-serif" font-size="12">UPDATED ${safe(date)} · SOURCE: GITHUB GRAPHQL API</text>
             </svg>`;
-            fs.writeFileSync("github-stats.svg", card("GITHUB STATISTICS", statBlocks) + "\\n");
+            fs.writeFileSync("github-stats.svg", card("GITHUB STATISTICS", statBlocks) + "\n");
 
             const languageTotals = new Map();
             for (const repo of repos) {
@@ -132,13 +132,13 @@ jobs:
             const languageBody = languages.length
               ? languageRows
               : '<text x="42" y="112" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="16">No public language data available yet.</text>';
-            fs.writeFileSync("top-langs.svg", card("MOST USED PROGRAMMING LANGUAGES", languageBody) + "\\n");
+            fs.writeFileSync("top-langs.svg", card("MOST USED PROGRAMMING LANGUAGES", languageBody) + "\n");
       - name: Commit updated card
         run: |
-          if [[ -n "$(git status --porcelain github-status.svg)" ]]; then
+          if [[ -n "$(git status --porcelain github-status.svg github-stats.svg top-langs.svg)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add github-status.svg
+            git add github-status.svg github-stats.svg top-langs.svg
             git commit -m "chore(profile): refresh GitHub status card"
             git push
           fi
