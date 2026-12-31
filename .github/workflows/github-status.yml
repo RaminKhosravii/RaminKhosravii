@@ -91,9 +91,9 @@ jobs:
             ];
             const statBlocks = stats.map(([label, value], index) => {
               const x = 38 + index * 236;
-              return `<rect x="${x}" y="94" width="210" height="105" rx="13" fill="#21152f" stroke="#56327c"/>
-                <text x="${x + 16}" y="127" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="12" letter-spacing=".7">${safe(label)}</text>
-                <text x="${x + 16}" y="174" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="700">${Number(value).toLocaleString("en-US")}</text>`;
+              return `<rect x="${x}" y="94" width="210" height="105" rx="13" fill="#171320" stroke="#342642"/>
+                <text x="${x + 16}" y="127" fill="#a99ab8" font-family="Arial,sans-serif" font-size="12" letter-spacing=".7">${safe(label)}</text>
+                <text x="${x + 16}" y="174" fill="#f7f4fb" font-family="Arial,sans-serif" font-size="34" font-weight="700">${Number(value).toLocaleString("en-US")}</text>`;
             }).join("");
             const card = (title, body) => `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
               <defs>
